@@ -1,0 +1,5 @@
+Maternal_allele,Paternal_allele,Possible_fetal_genotype,Probability_percent,Interpretation
+REF,REF,REF / REF,25,No entered variant inherited
+REF,ABCA12_variant_B,REF / ABCA12_variant_B,25,One entered variant inherited
+ABCA12_variant_A,REF,REF / ABCA12_variant_A,25,One entered variant inherited
+ABCA12_variant_A,ABCA12_variant_B,ABCA12_variant_A / ABCA12_variant_B,25,Biallelic pathogenic/likely pathogenic genotype pattern; specialist confirmation required

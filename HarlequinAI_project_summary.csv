@@ -1,0 +1,10 @@
+Metric,Value
+HI_dataset_rows_after_cleaning,13986
+HI_normal_samples,5
+HI_patient_samples,4
+CRISPR_dataset_rows_after_cleaning,1283
+CRISPR_WT_samples,3
+CRISPR_KO_samples,3
+HI_vs_normal_genes_tested,13986
+CRISPR_KO_vs_WT_genes_tested,1283
+ABCA12_ClinVar_records,3703
